@@ -12,7 +12,7 @@
     "renovate"
   ],
   "internalChecksFilter": "strict",
-  "minimumReleaseAge": "14 days",
+  "minimumReleaseAge": "7 days",
   "packageRules": [
     {
       "automerge": true,
